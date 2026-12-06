@@ -19,3 +19,7 @@
 ## D-005 — Separate recovered metadata from private artifacts
 
 **Accepted.** Commit only the sanitized audit and public match facts at this checkpoint. Do not publish unlisted team Drive references, raw notebooks with stored outputs, private scouting records, or credentials to make a checkout self-contained. Keep raw artifacts in an approved team workspace; identify them here by role, verification state and fingerprint when available. This preserves recoverability without broadening access. The public snapshot is a source fixture, not the final V2 data contract.
+
+## D-006 — Owner-only scouting data and code-only bridge
+
+**Accepted / input bridge implemented (2026-12-06).** Keep private team scouting in an owner-only Drive Sheet; publish only a generic authenticated read-only loader, synthetic tests, and usage guidance. Do not publish sheet IDs/links, photos, raw records, scouts' identities or fetched outputs. Preserve missing observations and gate unverified handwritten overall values from verified individual robot scores. This is not end-to-end model integration: the team's actual strategy runner and verified scoring contract remain unavailable. See [guide](../PRIVATE_SCOUTING_INTEGRATION.md).
