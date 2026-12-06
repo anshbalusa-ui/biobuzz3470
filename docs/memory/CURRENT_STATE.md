@@ -23,3 +23,9 @@
 3. Record same-cutoff results for the existing V1, original pooled/weighted, and simple baselines as available. Port and test the needed module boundaries against the master prompt; do not declare predictions or strategy validated without held-out evidence.
 
 See [HANDOFF.md](HANDOFF.md) for the ordered restart workflow and [KNOWN_ISSUES.md](KNOWN_ISSUES.md) for confirmed risks versus hypotheses.
+
+## Private scouting input bridge (2026-12-06)
+
+- Owner-only Google Sheet created outside the public repo: 65 photo-transcribed team/match slots, 13 team IDs, unresolved IDs and provenance tracked separately. Permissions verified owner-only. No private Sheet link or scout names committed.
+- Public code-only adapter [src/private_scout_bridge.py](../../src/private_scout_bridge.py), synthetic tests, and [integration guide](../PRIVATE_SCOUTING_INTEGRATION.md) implemented. Local synthetic tests passed; actual OAuth read from the notebook and full prediction runtime not validated.
+- Handwritten totals are unverified; do not use as individual robot ability estimates. The V1/V2 strategy runner is still missing; full integration awaits its authorized source, verified point units, and chronological replay.
