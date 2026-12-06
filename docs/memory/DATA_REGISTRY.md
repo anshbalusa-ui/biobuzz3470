@@ -37,3 +37,10 @@ One row per official qualification result, keyed by `season` (FIRST season start
 Reported November 1 output names: `team_rankings.csv`, `scoring_leaders.csv`, `defense_leaders.csv`, `merged_robot_match_observations.csv`, `rank_sensitivity.csv`, `trends.csv`, `quality_flags.csv`, `quarantined_rows.csv`, `clean_scout_rows.csv`, `sample_counts.csv`.
 
 Original shared code writes `module3_team_comparison.csv`, `module3_sensitivity.csv`, `module3_trends.csv`, `module3_metric_comparison.csv`, `module3_autonomous_path_profiles.csv`, and `module3_recency_weights.csv` when enabled (cell 13); Module 5 has `module5_predictions.csv` and `module5_our_matches.csv` exports (cell 30). These names identify code paths, not recovered historical CSV files.
+
+## Private photo-transcribed Meet 1 batch (2026-12-06)
+
+- Source: scouting photographs supplied in team conversation for BIOBUZZ 2026, FIRST event `2026/USCANOEBHM1`. Initial private transcription completed 2026-12-06.
+- Storage/access: owner-only Google Sheet in authorized user's Drive. No public file ID, URL, scout name, raw record or photograph is committed here.
+- Scope: 65 team/match slots covering 13 team IDs, plus unresolved attribution and attendance notes. All handwritten overall entries are unverified. Blank means unknown, not zero; some totals have unresolved conflicts with official alliance results.
+- Code-only read adapter and provenance policy: [private bridge](../../src/private_scout_bridge.py), [integration guide](../PRIVATE_SCOUTING_INTEGRATION.md). Synthetic tests passed but the real strategy runner and chronological verification are unavailable.
