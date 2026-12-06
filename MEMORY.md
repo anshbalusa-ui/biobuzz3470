@@ -12,3 +12,9 @@
 Use verified in-game robot observations for scouting rankings; do not mix in pregame claims, synthetic fixtures, or alliance scores as robot measurements. Preserve missingness, chronology, season boundaries, and attribution. Show defense separately from official scoring. Diagnose live errors from saved inputs and outputs rather than assuming complexity will fix them. Use chronological holdouts and simple baselines before claiming predictive improvement; record each experiment and its data cutoff.
 
 Read [current state](docs/memory/CURRENT_STATE.md) and [handoff](docs/memory/HANDOFF.md) before acting. The V2 master requirements and authorized November 1 source/data are not in the public checkout. See [decisions](docs/memory/DECISIONS.md) and [known issues](docs/memory/KNOWN_ISSUES.md) for rationale and open investigations.
+
+## Private scouting input (December 6, 2026)
+
+- An owner-only Google Sheet outside this repository holds an initial photo-transcribed BIOBUZZ Meet 1 batch (65 robot/match slots for 13 team IDs). No scout names or photos were copied to the Sheet; its URL/ID is deliberately absent from Git.
+- Generic read-only adapter: [src/private_scout_bridge.py](src/private_scout_bridge.py). Synthetic tests: [tests/test_private_scout_bridge.py](tests/test_private_scout_bridge.py). Usage and limits: [private scouting integration](docs/PRIVATE_SCOUTING_INTEGRATION.md).
+- Every imported handwritten overall value remains explicitly unverified as robot points. Actual strategy notebook/Module 6 was not recovered; this is a tested input bridge, not a running or validated prediction/strategy system.
