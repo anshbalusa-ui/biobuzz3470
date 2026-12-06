@@ -23,3 +23,7 @@
 ## D-006 — Owner-only scouting data and code-only bridge
 
 **Accepted / input bridge implemented (2026-12-06).** Keep private team scouting in an owner-only Drive Sheet; publish only a generic authenticated read-only loader, synthetic tests, and usage guidance. Do not publish sheet IDs/links, photos, raw records, scouts' identities or fetched outputs. Preserve missing observations and gate unverified handwritten overall values from verified individual robot scores. This is not end-to-end model integration: the team's actual strategy runner and verified scoring contract remain unavailable. See [guide](../PRIVATE_SCOUTING_INTEGRATION.md).
+
+## D-007 — Joint tactical roles before numerical win claims
+
+**Implemented, synthetic-tested (2026-12-06).** Use measured range-specific attributable points per minute, with accuracy and sample counts as context. Minimum 2 matches, 10 shots and 30 seconds per range. Defense compares verified target-specific denial minus penalties against own scoring opportunity cost; requires legal confirmation, two defensive matches/30 seconds, known opponent rate and a heuristic gain above 3 points/min. At most one defender; 2–3 matches imply hybrid, 4+ imply defense. Otherwise score first. These are conservative policy assumptions, not calibrated thresholds. Reject ranking-derived shot rates and unverifiable score attribution. See `docs/ALLIANCE_STRATEGY.md`.

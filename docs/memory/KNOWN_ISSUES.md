@@ -26,3 +26,7 @@ No live incident has been reproduced. The source findings below are not claims a
 | Recommendations were not driven by calibrated predictions | Find the exact decision inputs/outputs and check which prediction, rules, and risk quantities reached strategy. A good-looking rank table does not validate an alliance recommendation. |
 
 Recover the original disputed input, as-of config, output, and expected result before recording a cause as verified. The source and access blockers are in [CURRENT_STATE.md](CURRENT_STATE.md).
+
+## KI-06 — Missing tactical measurements and runtime integration
+
+**Open, 2026-12-06.** Module 6 planner exists and passes synthetic checks. Neither the existing private photo transcription nor original V1 schema establishes close/far attributable points per minute or target-specific defensive point denial. Fallback is provisional offense, not a calibrated tactic. Collect and verify these measurements; confirm field rules, availability and roster. Historical snapshots must be frozen before match cutoff; event-order filtering alone does not prove availability. Meet 2 schedule CSV was blank, and original Module 5 adapter and live OAuth run still need verification.

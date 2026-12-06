@@ -29,3 +29,9 @@ See [HANDOFF.md](HANDOFF.md) for the ordered restart workflow and [KNOWN_ISSUES.
 - Owner-only Google Sheet created outside the public repo: 65 photo-transcribed team/match slots, 13 team IDs, unresolved IDs and provenance tracked separately. Permissions verified owner-only. No private Sheet link or scout names committed.
 - Public code-only adapter [src/private_scout_bridge.py](../../src/private_scout_bridge.py), synthetic tests, and [integration guide](../PRIVATE_SCOUTING_INTEGRATION.md) implemented. Local synthetic tests passed; actual OAuth read from the notebook and full prediction runtime not validated.
 - Handwritten totals are unverified; do not use as individual robot ability estimates. The V1/V2 strategy runner is still missing; full integration awaits its authorized source, verified point units, and chronological replay.
+
+## Joint strategy module (2026-12-06)
+
+- Implemented `src/alliance_strategy.py` as a separate Module 6 heuristic planner, using the private Sheet bridge. It returns four-team matchup and two coordinated driver roles, range recommendations, legal defense target, auto/endgame and fallback. Six synthetic tests passed; CLI help exercised. Source/test Git blobs matched local tested versions.
+- Recovered authorized copies of both original notebooks from project attachments and inspected the 33-cell shared source and 13-cell V1 schema. Do not publish those notebooks. V1 has no close/far shot observations or target-specific point denial.
+- Missing tactical measurements produce provisional scoring-first plans; optional fields are documented, not fabricated. The current Meet 2 schedule file is blank. The actual Module 5 integration, real-data replay, OAuth runtime, and measured strategic effectiveness remain unverified. Supply confirmed roster and legal ranges and begin recording verified tactical measurements privately.

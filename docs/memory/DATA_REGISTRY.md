@@ -44,3 +44,7 @@ Original shared code writes `module3_team_comparison.csv`, `module3_sensitivity.
 - Storage/access: owner-only Google Sheet in authorized user's Drive. No public file ID, URL, scout name, raw record or photograph is committed here.
 - Scope: 65 team/match slots covering 13 team IDs, plus unresolved attribution and attendance notes. All handwritten overall entries are unverified. Blank means unknown, not zero; some totals have unresolved conflicts with official alliance results.
 - Code-only read adapter and provenance policy: [private bridge](../../src/private_scout_bridge.py), [integration guide](../PRIVATE_SCOUTING_INTEGRATION.md). Synthetic tests passed but the real strategy runner and chronological verification are unavailable.
+
+## Tactical input schema (2026-12-06)
+
+Private tactical columns are defined in `docs/ALLIANCE_STRATEGY.md`. Existing photo-derived observations lack verified close/far and target-specific defense measurements. No new tactical measurements were fabricated or published. Loader reads the used Observations tab including optional future columns. Source notebooks were recovered in authorized project attachments and inspected; do not commit raw copies or access links. Meet 2 qualification CSV at `data/official/2026/USCANOEBHM2/qualifcations.csv` was inspected and blank; operator must supply actual matchup until populated.

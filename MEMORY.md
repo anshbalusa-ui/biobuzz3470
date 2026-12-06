@@ -18,3 +18,8 @@ Read [current state](docs/memory/CURRENT_STATE.md) and [handoff](docs/memory/HAN
 - An owner-only Google Sheet outside this repository holds an initial photo-transcribed BIOBUZZ Meet 1 batch (65 robot/match slots for 13 team IDs). No scout names or photos were copied to the Sheet; its URL/ID is deliberately absent from Git.
 - Generic read-only adapter: [src/private_scout_bridge.py](src/private_scout_bridge.py). Synthetic tests: [tests/test_private_scout_bridge.py](tests/test_private_scout_bridge.py). Usage and limits: [private scouting integration](docs/PRIVATE_SCOUTING_INTEGRATION.md).
 - Every imported handwritten overall value remains explicitly unverified as robot points. Actual strategy notebook/Module 6 was not recovered; this is a tested input bridge, not a running or validated prediction/strategy system.
+
+## Joint driver strategy (December 6, 2026)
+
+- Module 6 now has a standalone tactical planner, `src/alliance_strategy.py`, with a private-loader entrypoint, readable driver brief and CLI. Assigns both allied robots' roles, range, legal defensive target, coordination and contingencies. See `docs/ALLIANCE_STRATEGY.md`.
+- Six synthetic tests passed locally. Range/defense require verified measurements; legacy handwritten scores cannot determine tactical roles. Original notebooks recovered from authorized project attachments and inspected; V1 has no close/far split. No real strategic accuracy or OAuth run claimed.
