@@ -11,7 +11,7 @@ from typing import Any, Iterable, Mapping
 from urllib.parse import quote
 
 SHEET_ENV = "BIOBUZZ_SCOUTING_SHEET_ID"
-SHEET_RANGE = "Observations!A1:R"
+SHEET_RANGE = "Observations"  # Read used columns, including optional strategy measurements.
 READONLY_SCOPE = "https://www.googleapis.com/auth/spreadsheets.readonly"
 
 KEY_FIELDS = ("season", "event_code", "match_level", "match_number", "team_id")
